@@ -36,7 +36,7 @@ if pilih_kategori != "Semua":df = df[df["Kategori"] == pilih_kategori]
 def format_angka(angka):
     return f"{angka:,.0f}".replace(",", ".")
 
-# Membuat KPI
+# Membuat KPI/Scorecard
 total_penjualan = df["Total Penjualan"].sum()
 total_unit = df["Jumlah Terjual"].sum()
 col1, col2 = st.columns(2)
